@@ -1,0 +1,4 @@
+Model,Training Time (seconds),Total Parameters,Trainable Parameters
+MobileNetV2,168.85,2270794,1523530
+EfficientNetB0,289.06,4062381,1496170
+ResNet50,387.1,23608202,14449162

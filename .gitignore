@@ -1,0 +1,46 @@
+
+# VIRTUAL ENVIRONMENT
+tipat_env/
+tipat_api_env/
+tipat_api_keras3/
+venv/
+.venv/
+env/
+ENV/
+
+# DATASET
+/Tipat/
+/Foto_Tipat_Baru/
+/Tipat_Compare_Preprocessed/
+
+# MODEL DAN CHECKPOINT
+/Tipat_Compare_Models/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+
+# PYTHON CACHE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ENVIRONMENT VARIABLES
+.env
+.env.*
+!.env.example
+
+# IDE / EDITOR
+.vscode/
+.idea/
+
+# TEMPORARY FILES
+*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store

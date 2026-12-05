@@ -1,0 +1,12 @@
+fast api
+
+cd ".\Tipat_FastAPI_Postman"
+.\tipat_api_keras3\Scripts\Activate.ps1
+python -m uvicorn app:app --host 127.0.0.1 --port 8000
+http://127.0.0.1:8000/docs
+
+
+
+post man 
+http://127.0.0.1:8000/predict
+http://127.0.0.1:8000/predict

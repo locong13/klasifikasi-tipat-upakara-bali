@@ -1,0 +1,22 @@
+{
+  "info": {
+    "name": "Tipat Deep Learning API",
+    "description": "Uji FastAPI klasifikasi Tipat Upakara Bali (model EfficientNetB0)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{"key": "base_url", "value": "http://127.0.0.1:8000"}],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {"method": "GET", "url": {"raw": "{{base_url}}/health", "host": ["{{base_url}}"], "path": ["health"]}}
+    },
+    {
+      "name": "Predict Tipat",
+      "request": {
+        "method": "POST",
+        "url": {"raw": "{{base_url}}/predict", "host": ["{{base_url}}"], "path": ["predict"]},
+        "body": {"mode": "formdata", "formdata": [{"key": "file", "type": "file", "src": "", "description": "Pilih JPG/PNG/WEBP di komputer setelah mengimpor collection"}]}
+      }
+    }
+  ]
+}

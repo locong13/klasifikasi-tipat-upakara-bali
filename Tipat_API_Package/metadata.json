@@ -1,0 +1,13 @@
+{
+  "architecture": "EfficientNetB0",
+  "image_size": [
+    224,
+    224
+  ],
+  "input_color_mode": "RGB",
+  "input_dtype": "float32",
+  "preprocessing": "tf.keras.applications.efficientnetb0.preprocess_input",
+  "class_names_order": "Sama seperti class_names.json, indeks dimulai dari 0",
+  "model_file": "tipat_model.keras",
+  "notes": "Model telah mencakup classifier head, gunakan output softmax untuk kelas/confidence."
+}

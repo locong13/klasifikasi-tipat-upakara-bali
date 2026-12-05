@@ -1,0 +1,292 @@
+Model,filepath,Actual,Predicted,Correct,Confidence
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211947 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9908515810966492
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211952.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9972223043441772
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212045 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.919493556022644
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212138 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9945322275161743
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212154.jpg,Tipat Dampulan,Tipat Dampulan,True,0.985831081867218
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_213413.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9930846691131592
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214113.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9951351284980774
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214145.jpg,Tipat Dampulan,Tipat Dampulan,True,0.67613285779953
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214215(0).jpg,Tipat Dampulan,Tipat Dampulan,True,0.9967027306556702
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214622.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9113194346427917
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 2.jpg,Tipat Dampulan,Tipat Gong,False,0.8038631081581116
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 5.jpg,Tipat Dampulan,Tipat Dampulan,True,0.5123481154441833
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015315.jpg,Tipat Gatep,Tipat Gatep,True,0.999731719493866
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015336.jpg,Tipat Gatep,Tipat Gatep,True,0.9996980428695679
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015346.jpg,Tipat Gatep,Tipat Gatep,True,0.9999717473983765
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015407.jpg,Tipat Gatep,Tipat Gatep,True,0.9999814033508301
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015526.jpg,Tipat Gatep,Tipat Gatep,True,0.9997431635856628
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015543.jpg,Tipat Gatep,Tipat Gatep,True,0.9996055960655212
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015848.jpg,Tipat Gatep,Tipat Gatep,True,0.9867233633995056
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203358.jpg,Tipat Gatep,Tipat Gatep,True,0.9962096214294434
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203422.jpg,Tipat Gatep,Tipat Gatep,True,0.9704909920692444
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_214932.jpg,Tipat Gong,Tipat Sirikan,False,0.7751954793930054
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215022.jpg,Tipat Gong,Tipat Gong,True,0.9903291463851929
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215038.jpg,Tipat Gong,Tipat Gong,True,0.9549193978309631
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215252.jpg,Tipat Gong,Tipat Gong,True,0.9897023439407349
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215516.jpg,Tipat Gong,Tipat Gong,True,0.9806230068206787
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215524.jpg,Tipat Gong,Tipat Gong,True,0.9880394339561462
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215725.jpg,Tipat Gong,Tipat Gong,True,0.9698336124420166
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215731.jpg,Tipat Gong,Tipat Gong,True,0.9681716561317444
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215821.jpg,Tipat Gong,Tipat Sirikan,False,0.4530089795589447
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 2.jpg,Tipat Gong,Tipat Gong,True,0.9107875823974609
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 7.jpg,Tipat Gong,Tipat Gong,True,0.5491976737976074
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220121.jpg,Tipat Kukur,Tipat Kukur,True,0.9985001087188721
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220140.jpg,Tipat Kukur,Tipat Kukur,True,0.996880292892456
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220244.jpg,Tipat Kukur,Tipat Kukur,True,0.9945026636123657
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220745.jpg,Tipat Kukur,Tipat Kukur,True,0.9741731882095337
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220755.jpg,Tipat Kukur,Tipat Kukur,True,0.9379992485046387
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220926.jpg,Tipat Kukur,Tipat Kukur,True,0.9973987340927124
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220947.jpg,Tipat Kukur,Tipat Kukur,True,0.9988800883293152
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_221125.jpg,Tipat Kukur,Tipat Kukur,True,0.9996856451034546
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221402.jpg,Tipat Lepet,Tipat Lepet,True,0.9498777389526367
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221422.jpg,Tipat Lepet,Tipat Lepet,True,0.8646035194396973
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221432.jpg,Tipat Lepet,Tipat Lepet,True,0.9809673428535461
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221448.jpg,Tipat Lepet,Tipat Lepet,True,0.9937019348144531
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221651.jpg,Tipat Lepet,Tipat Lepet,True,0.8749054074287415
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221814.jpg,Tipat Lepet,Tipat Lepet,True,0.9778339862823486
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221830.jpg,Tipat Lepet,Tipat Lepet,True,0.9982074499130249
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221932.jpg,Tipat Lepet,Tipat Kukur,False,0.43503889441490173
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222600.jpg,Tipat Nasi,Tipat Nasi,True,0.9999265670776367
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222637.jpg,Tipat Nasi,Tipat Nasi,True,0.9996386766433716
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222726.jpg,Tipat Nasi,Tipat Nasi,True,0.9971047043800354
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222802.jpg,Tipat Nasi,Tipat Nasi,True,0.9931500554084778
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223049.jpg,Tipat Nasi,Tipat Nasi,True,0.9356280565261841
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223054.jpg,Tipat Nasi,Tipat Nasi,True,0.9626202583312988
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223111.jpg,Tipat Nasi,Tipat Nasi,True,0.4712226688861847
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223135.jpg,Tipat Nasi,Tipat Nasi,True,0.5895468592643738
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200344.jpg,Tipat Nasi,Tipat Nasi,True,0.9995983242988586
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200419.jpg,Tipat Nasi,Tipat Nasi,True,0.999241828918457
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200610.jpg,Tipat Nasi,Tipat Nasi,True,0.9988909363746643
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225453.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9795140027999878
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225503.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9981757402420044
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225527.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9962489008903503
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225939.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9982441663742065
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230108.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9998761415481567
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230110.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9997614026069641
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230117.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9997544884681702
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230230.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9990419745445251
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230243.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9988610744476318
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223214.jpg,Tipat Sari,Tipat Sari,True,0.5461364984512329
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223239.jpg,Tipat Sari,Tipat Sari,True,0.985847532749176
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223250.jpg,Tipat Sari,Tipat Sari,True,0.9725775718688965
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223254.jpg,Tipat Sari,Tipat Sari,True,0.9296076893806458
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223432.jpg,Tipat Sari,Tipat Sari,True,0.9793421626091003
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223457.jpg,Tipat Sari,Tipat Sari,True,0.9977078437805176
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223734.jpg,Tipat Sari,Tipat Sari,True,0.998344898223877
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223837.jpg,Tipat Sari,Tipat Sari,True,0.9953433275222778
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223854.jpg,Tipat Sari,Tipat Sari,True,0.9958274960517883
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224514.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9862115383148193
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224629.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9985079169273376
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224637.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9926126003265381
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224710.jpg,Tipat Sirikan,Tipat Sirikan,True,0.992942214012146
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224916.jpg,Tipat Sirikan,Tipat Sirikan,True,0.7422163486480713
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224958.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9444433450698853
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225013.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9772442579269409
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225020.jpg,Tipat Sirikan,Tipat Sirikan,True,0.982196569442749
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225035.jpg,Tipat Sirikan,Tipat Sirikan,True,0.5100515484809875
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 3.jpg,Tipat Sirikan,Tipat Gong,False,0.7118738889694214
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 7.jpg,Tipat Sirikan,Tipat Sirikan,True,0.981205940246582
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020600.jpg,Tipat Taluh,Tipat Taluh,True,0.9639692902565002
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020613.jpg,Tipat Taluh,Tipat Taluh,True,0.998778760433197
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020630.jpg,Tipat Taluh,Tipat Gatep,False,0.693352997303009
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020647.jpg,Tipat Taluh,Tipat Taluh,True,0.9656017422676086
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020707.jpg,Tipat Taluh,Tipat Taluh,True,0.8307831883430481
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020733.jpg,Tipat Taluh,Tipat Taluh,True,0.9912781119346619
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_021200.jpg,Tipat Taluh,Tipat Gatep,False,0.547377347946167
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203513.jpg,Tipat Taluh,Tipat Taluh,True,0.5618826746940613
+MobileNetV2,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203544.jpg,Tipat Taluh,Tipat Taluh,True,0.6213859915733337
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211947 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9900857210159302
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211952.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9928011894226074
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212045 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.930514395236969
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212138 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9958266615867615
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212154.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9940789937973022
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_213413.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9800337553024292
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214113.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9862738251686096
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214145.jpg,Tipat Dampulan,Tipat Dampulan,True,0.989185094833374
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214215(0).jpg,Tipat Dampulan,Tipat Dampulan,True,0.9900398850440979
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214622.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9804398417472839
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 2.jpg,Tipat Dampulan,Tipat Gong,False,0.3129735589027405
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 5.jpg,Tipat Dampulan,Tipat Dampulan,True,0.8549515008926392
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015315.jpg,Tipat Gatep,Tipat Gatep,True,0.9998257756233215
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015336.jpg,Tipat Gatep,Tipat Gatep,True,0.9999686479568481
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015346.jpg,Tipat Gatep,Tipat Gatep,True,0.9997106194496155
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015407.jpg,Tipat Gatep,Tipat Gatep,True,0.9997244477272034
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015526.jpg,Tipat Gatep,Tipat Gatep,True,0.9953376054763794
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015543.jpg,Tipat Gatep,Tipat Gatep,True,0.9973850846290588
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015848.jpg,Tipat Gatep,Tipat Gatep,True,0.9996047616004944
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203358.jpg,Tipat Gatep,Tipat Gatep,True,0.9999475479125977
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203422.jpg,Tipat Gatep,Tipat Gatep,True,0.9871097803115845
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_214932.jpg,Tipat Gong,Tipat Sirikan,False,0.8165384531021118
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215022.jpg,Tipat Gong,Tipat Gong,True,0.9830371737480164
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215038.jpg,Tipat Gong,Tipat Gong,True,0.900894284248352
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215252.jpg,Tipat Gong,Tipat Gong,True,0.9953243732452393
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215516.jpg,Tipat Gong,Tipat Gong,True,0.8994424939155579
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215524.jpg,Tipat Gong,Tipat Gong,True,0.9754955172538757
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215725.jpg,Tipat Gong,Tipat Gong,True,0.9827681183815002
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215731.jpg,Tipat Gong,Tipat Gong,True,0.8796068429946899
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215821.jpg,Tipat Gong,Tipat Sirikan,False,0.8921185731887817
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 2.jpg,Tipat Gong,Tipat Gong,True,0.9591656923294067
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 7.jpg,Tipat Gong,Tipat Gong,True,0.9859594702720642
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220121.jpg,Tipat Kukur,Tipat Kukur,True,0.9988546371459961
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220140.jpg,Tipat Kukur,Tipat Kukur,True,0.9894341826438904
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220244.jpg,Tipat Kukur,Tipat Kukur,True,0.9983912110328674
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220745.jpg,Tipat Kukur,Tipat Kukur,True,0.9899877905845642
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220755.jpg,Tipat Kukur,Tipat Kukur,True,0.9863116145133972
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220926.jpg,Tipat Kukur,Tipat Kukur,True,0.9983747005462646
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220947.jpg,Tipat Kukur,Tipat Kukur,True,0.9955961108207703
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_221125.jpg,Tipat Kukur,Tipat Kukur,True,0.9953981041908264
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221402.jpg,Tipat Lepet,Tipat Lepet,True,0.9264112710952759
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221422.jpg,Tipat Lepet,Tipat Lepet,True,0.803056001663208
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221432.jpg,Tipat Lepet,Tipat Lepet,True,0.9952280521392822
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221448.jpg,Tipat Lepet,Tipat Lepet,True,0.9835605621337891
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221651.jpg,Tipat Lepet,Tipat Lepet,True,0.9628454446792603
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221814.jpg,Tipat Lepet,Tipat Lepet,True,0.9232882261276245
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221830.jpg,Tipat Lepet,Tipat Lepet,True,0.9595353007316589
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221932.jpg,Tipat Lepet,Tipat Lepet,True,0.9876058101654053
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222600.jpg,Tipat Nasi,Tipat Nasi,True,0.9811103343963623
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222637.jpg,Tipat Nasi,Tipat Nasi,True,0.9912812113761902
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222726.jpg,Tipat Nasi,Tipat Nasi,True,0.9966024160385132
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222802.jpg,Tipat Nasi,Tipat Nasi,True,0.9253064393997192
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223049.jpg,Tipat Nasi,Tipat Nasi,True,0.8989238142967224
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223054.jpg,Tipat Nasi,Tipat Nasi,True,0.9060420989990234
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223111.jpg,Tipat Nasi,Tipat Nasi,True,0.9484555125236511
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223135.jpg,Tipat Nasi,Tipat Nasi,True,0.9752150774002075
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200344.jpg,Tipat Nasi,Tipat Nasi,True,0.9998441934585571
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200419.jpg,Tipat Nasi,Tipat Nasi,True,0.9997252821922302
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200610.jpg,Tipat Nasi,Tipat Nasi,True,0.9950311183929443
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225453.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9915487170219421
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225503.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9984083771705627
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225527.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9987994432449341
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225939.jpg,Tipat Pengambean,Tipat Pengambean,True,0.997688889503479
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230108.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9947690367698669
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230110.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9894877672195435
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230117.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9951593279838562
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230230.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9997615218162537
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230243.jpg,Tipat Pengambean,Tipat Pengambean,True,0.978199303150177
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223214.jpg,Tipat Sari,Tipat Sari,True,0.9950683116912842
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223239.jpg,Tipat Sari,Tipat Sari,True,0.9524382948875427
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223250.jpg,Tipat Sari,Tipat Sari,True,0.9907634854316711
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223254.jpg,Tipat Sari,Tipat Sari,True,0.987217128276825
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223432.jpg,Tipat Sari,Tipat Sari,True,0.9980605244636536
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223457.jpg,Tipat Sari,Tipat Sari,True,0.9988641738891602
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223734.jpg,Tipat Sari,Tipat Sari,True,0.9810081124305725
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223837.jpg,Tipat Sari,Tipat Sari,True,0.9953888654708862
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223854.jpg,Tipat Sari,Tipat Sari,True,0.9848244786262512
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224514.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9946762323379517
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224629.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9862949252128601
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224637.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9891912341117859
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224710.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9998903274536133
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224916.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9324217438697815
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224958.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9961634874343872
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225013.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9905285239219666
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225020.jpg,Tipat Sirikan,Tipat Sirikan,True,0.998654842376709
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225035.jpg,Tipat Sirikan,Tipat Sirikan,True,0.8871166706085205
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 3.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9087165594100952
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 7.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9980936646461487
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020600.jpg,Tipat Taluh,Tipat Taluh,True,0.9985834360122681
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020613.jpg,Tipat Taluh,Tipat Taluh,True,0.9925780892372131
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020630.jpg,Tipat Taluh,Tipat Taluh,True,0.980880081653595
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020647.jpg,Tipat Taluh,Tipat Taluh,True,0.9950679540634155
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020707.jpg,Tipat Taluh,Tipat Taluh,True,0.9916541576385498
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020733.jpg,Tipat Taluh,Tipat Taluh,True,0.98377925157547
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_021200.jpg,Tipat Taluh,Tipat Taluh,True,0.7419508695602417
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203513.jpg,Tipat Taluh,Tipat Taluh,True,0.976369321346283
+EfficientNetB0,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203544.jpg,Tipat Taluh,Tipat Taluh,True,0.9552231431007385
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211947 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9999222755432129
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_211952.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9999836683273315
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212045 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.987288236618042
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212138 - Copy.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9999436140060425
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_212154.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9981441497802734
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_213413.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9999880790710449
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214113.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9997828602790833
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214145.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9998204112052917
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214215(0).jpg,Tipat Dampulan,Tipat Dampulan,True,0.9988275170326233
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\20261020_214622.jpg,Tipat Dampulan,Tipat Dampulan,True,0.6902878284454346
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 2.jpg,Tipat Dampulan,Tipat Gong,False,0.9707786440849304
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Dampulan\Tipat Dampulan 5.jpg,Tipat Dampulan,Tipat Dampulan,True,0.9914264678955078
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015315.jpg,Tipat Gatep,Tipat Gatep,True,0.99692302942276
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015336.jpg,Tipat Gatep,Tipat Gatep,True,0.9994852542877197
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015346.jpg,Tipat Gatep,Tipat Gatep,True,0.999995231628418
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015407.jpg,Tipat Gatep,Tipat Gatep,True,0.9999127388000488
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015526.jpg,Tipat Gatep,Tipat Gatep,True,0.9995323419570923
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015543.jpg,Tipat Gatep,Tipat Gatep,True,0.9975364208221436
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261028_015848.jpg,Tipat Gatep,Tipat Gatep,True,0.9835954904556274
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203358.jpg,Tipat Gatep,Tipat Gatep,True,0.9999639987945557
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gatep\20261124_203422.jpg,Tipat Gatep,Tipat Gatep,True,0.9931418299674988
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_214932.jpg,Tipat Gong,Tipat Gong,True,0.9189807772636414
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215022.jpg,Tipat Gong,Tipat Gong,True,0.9487098455429077
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215038.jpg,Tipat Gong,Tipat Gong,True,0.9750598073005676
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215252.jpg,Tipat Gong,Tipat Gong,True,0.9860475063323975
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215516.jpg,Tipat Gong,Tipat Gong,True,0.9821839332580566
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215524.jpg,Tipat Gong,Tipat Gong,True,0.9993201494216919
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215725.jpg,Tipat Gong,Tipat Gong,True,0.9142618179321289
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215731.jpg,Tipat Gong,Tipat Gong,True,0.9911975264549255
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\20261020_215821.jpg,Tipat Gong,Tipat Nasi,False,0.5379236340522766
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 2.jpg,Tipat Gong,Tipat Gong,True,0.6508710980415344
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Gong\Tipat Gong 7.jpg,Tipat Gong,Tipat Gong,True,0.9929702877998352
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220121.jpg,Tipat Kukur,Tipat Kukur,True,0.9843906760215759
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220140.jpg,Tipat Kukur,Tipat Kukur,True,0.9992628693580627
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220244.jpg,Tipat Kukur,Tipat Kukur,True,0.9968968629837036
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220745.jpg,Tipat Kukur,Tipat Kukur,True,0.9995903372764587
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220755.jpg,Tipat Kukur,Tipat Kukur,True,0.9983186721801758
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220926.jpg,Tipat Kukur,Tipat Kukur,True,0.9999629259109497
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_220947.jpg,Tipat Kukur,Tipat Kukur,True,0.9982314705848694
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Kukur\20261020_221125.jpg,Tipat Kukur,Tipat Kukur,True,0.999567449092865
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221402.jpg,Tipat Lepet,Tipat Lepet,True,0.9969507455825806
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221422.jpg,Tipat Lepet,Tipat Lepet,True,0.9630874395370483
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221432.jpg,Tipat Lepet,Tipat Lepet,True,0.9929314851760864
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221448.jpg,Tipat Lepet,Tipat Lepet,True,0.9948327541351318
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221651.jpg,Tipat Lepet,Tipat Lepet,True,0.9994656443595886
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221814.jpg,Tipat Lepet,Tipat Lepet,True,0.9928455948829651
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221830.jpg,Tipat Lepet,Tipat Lepet,True,0.994159460067749
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Lepet\20261020_221932.jpg,Tipat Lepet,Tipat Lepet,True,0.9977771639823914
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222600.jpg,Tipat Nasi,Tipat Nasi,True,0.9344022870063782
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222637.jpg,Tipat Nasi,Tipat Nasi,True,0.9789345860481262
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222726.jpg,Tipat Nasi,Tipat Nasi,True,0.9996312856674194
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_222802.jpg,Tipat Nasi,Tipat Nasi,True,0.9308922290802002
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223049.jpg,Tipat Nasi,Tipat Nasi,True,0.8458674550056458
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223054.jpg,Tipat Nasi,Tipat Nasi,True,0.9764644503593445
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223111.jpg,Tipat Nasi,Tipat Nasi,True,0.9988559484481812
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261020_223135.jpg,Tipat Nasi,Tipat Sirikan,False,0.8349137306213379
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200344.jpg,Tipat Nasi,Tipat Nasi,True,0.9993299245834351
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200419.jpg,Tipat Nasi,Tipat Nasi,True,0.9839571714401245
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Nasi\20261124_200610.jpg,Tipat Nasi,Tipat Nasi,True,0.9976602792739868
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225453.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9261613488197327
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225503.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9974138736724854
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225527.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9956276416778564
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_225939.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9993709921836853
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230108.jpg,Tipat Pengambean,Tipat Pengambean,True,0.8748464584350586
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230110.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9763159155845642
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230117.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9998018145561218
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230230.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9837164878845215
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Pengambean\20261020_230243.jpg,Tipat Pengambean,Tipat Pengambean,True,0.9987707734107971
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223214.jpg,Tipat Sari,Tipat Sari,True,0.9967024922370911
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223239.jpg,Tipat Sari,Tipat Sari,True,0.999018669128418
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223250.jpg,Tipat Sari,Tipat Sari,True,0.9878712892532349
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223254.jpg,Tipat Sari,Tipat Sari,True,0.9227182865142822
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223432.jpg,Tipat Sari,Tipat Sari,True,0.9998986721038818
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223457.jpg,Tipat Sari,Tipat Sari,True,0.9932189583778381
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223734.jpg,Tipat Sari,Tipat Sari,True,0.9994907379150391
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223837.jpg,Tipat Sari,Tipat Sari,True,0.9962841868400574
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sari\20261020_223854.jpg,Tipat Sari,Tipat Sari,True,0.9691606760025024
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224514.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9845426082611084
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224629.jpg,Tipat Sirikan,Tipat Sirikan,True,0.999948263168335
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224637.jpg,Tipat Sirikan,Tipat Sirikan,True,0.999415397644043
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224710.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9998717308044434
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224916.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9894136190414429
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_224958.jpg,Tipat Sirikan,Tipat Sirikan,True,0.992240309715271
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225013.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9955185651779175
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225020.jpg,Tipat Sirikan,Tipat Sirikan,True,0.998521625995636
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\20261020_225035.jpg,Tipat Sirikan,Tipat Sirikan,True,0.5252671241760254
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 3.jpg,Tipat Sirikan,Tipat Sirikan,True,0.6951963305473328
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Sirikan\Tipat Sirikan 7.jpg,Tipat Sirikan,Tipat Sirikan,True,0.9969437718391418
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020600.jpg,Tipat Taluh,Tipat Taluh,True,0.9968630075454712
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020613.jpg,Tipat Taluh,Tipat Taluh,True,0.9965671300888062
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020630.jpg,Tipat Taluh,Tipat Taluh,True,0.9830470681190491
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020647.jpg,Tipat Taluh,Tipat Taluh,True,0.9980999827384949
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020707.jpg,Tipat Taluh,Tipat Taluh,True,0.9982832670211792
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_020733.jpg,Tipat Taluh,Tipat Taluh,True,0.786926805973053
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261028_021200.jpg,Tipat Taluh,Tipat Gatep,False,0.4598112404346466
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203513.jpg,Tipat Taluh,Tipat Taluh,True,0.8934578895568848
+ResNet50,C:\Users\Ryan\Documents\JURNEY KAMPUS\S7\DEEP LEARNING\proyek baru\Tipat_Compare_Preprocessed\test\Tipat Taluh\20261124_203544.jpg,Tipat Taluh,Tipat Gatep,False,0.8021048307418823
