@@ -213,3 +213,7 @@ API menolak content type yang tidak didukung (415), file kosong/rusak (400), ata
 - Virtual environment, cache, dataset lokal, split, dan checkpoint training besar tidak disertakan secara default. Sertakan kode, notebook, metadata, CSV evaluasi, serta paket model API yang ukurannya sesuai batas GitHub.
 - Periksa izin distribusi foto dari internet sebelum membagikan data. Lengkapi tautan unduhan data dan checkpoint yang sah jika tidak dimasukkan ke repository.
 - Lengkapi identitas anggota kelompok sesuai kebutuhan pengumpulan tugas.
+
+**Hasil model terbaik disimpan**
+
+[drive.google.com/drive/folders/1esEYEttN_QTPOKtqmydjV00tmGHXcDiC?usp=sharing](https://drive.google.com/drive/folders/1esEYEttN_QTPOKtqmydjV00tmGHXcDiC?usp=sharing)
